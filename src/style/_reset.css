@@ -1,0 +1,55 @@
+@import url(root.css);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins-Normal', serif;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+ul, ol {
+  list-style: disc;
+}
+
+a {
+  text-decoration: underline;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto-Normal', sans-serif;
+  font-weight: bold;
+}
+
+p, a {
+  font-family: 'Roboto-Normal', sans-serif;
+}
+
+.title-logo {
+  font-family: 'Roboto-Normal', sans-serif;
+  font-weight: bolder;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+button {
+  font-family: inherit;
+}

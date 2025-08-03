@@ -1,0 +1,63 @@
+@font-face { font-family: 'Poppins-Normal';
+  src:
+    url('/src/fonts/Poppins/Poppins-Regular.woff2') format('woff2'),
+    url('/src/fonts/Poppins/Poppins-Regular.woff') format('woff'),
+    url('/src/fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+}
+
+:root {
+    /* Colors */
+    --color-main-primary: #4D1074;
+    --color-main-secondary: ##9205EB;
+    --color-highligh: #efbf04;
+
+    --color-shadow-light: #7C7C7C;
+    --color-shadow-dark: #b2b2b2;
+
+    --color-background-light: #F4F4F4;
+    --color-background-dark: #121212;
+
+    --color-background-light-t: #F4F4F480;
+    --color-background-dark-t: #12121280;
+
+    --color-overlay-1: rgba(0, 0, 0, 0.75);
+    --color-overlay-2: rgba(0, 0, 0, 0.50);
+
+    --color-base-white: #ffffff;
+    --color-base-black: #000000;
+
+    /* Defaults */
+    line-height: 1.5;
+    scroll-behavior: smooth;
+
+    /* Themes */
+
+    /* Light */
+    --th-light-text-1: var(--color-base-black);
+    --th-light-text-2: var(--color-base-white);
+    --th-light-shadow: var(--color-shadow-light);
+    --th-light-bg-1: var(--color-background-light);
+    --th-light-bg-2: var(--color-background-dark);
+    --th-light-bg-t: var(--color-background-light-t);
+
+    /* Dark */
+    --th-dark-text-1: var(--color-base-white);
+    --th-dark-text-2: var(--color-base-black);
+    --th-dark-shadow: var(--color-shadow-dark);
+    --th-dark-bg-1: var(--color-background-dark);
+    --th-dark-bg-2: var(--color-background-light);
+    --th-dark-bg-t: var(--color-background-dark-t);
+}
+
+.hasTheme-Color {
+  transition: color 0.3s ease-in-out;
+}
+.hasTheme-Bg {
+  transition: background-color 0.3s ease-in-out;
+}
+.hasTheme-Border {
+  transition: border 0.3s ease-in-out;
+}
+.hasTheme-BoxShadow {
+  transition: box-shadow 0.3s ease-in-out;
+}
